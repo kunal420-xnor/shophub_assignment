@@ -1,0 +1,18 @@
+{
+  "name": "shophub-playwright-automation",
+  "version": "1.0.0",
+  "description": "End-to-end UI automation framework for ShopHub Pro using Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:parallel": "playwright test --workers=4",
+    "test:report": "playwright show-report",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0"
+  }
+}
