@@ -127,3 +127,4 @@ Screenshots and videos are captured automatically on test failure.
 - **No hard waits** – Only minimal waits used post-click for observational assertions
 - **Parallel execution** – Tests are fully independent and run in parallel by default
 - **Cross-browser** – Configured for Chromium, Firefox, WebKit, Mobile Chrome, Mobile Safari
+# shophub_assignment
